@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #FFFFFF;
+  color: #071410;
+  font: 14px sans-serif;
+  text-align: left;
+}
+
+body
+{
+  margin: 0px;
+  padding: 0.3px;
+}
+
+hidden
+{
+  display: none;
+}
+
+var
+{
+  color: #03071F;
+  font-weight: bold;
+}
+
+canvas:not(:fullscreen:invalid)
+{
+  background-color: #FFFFFF;
+  border: none;
+}
+
+canvas:fullscreen
+{
+  background-color: #000000;
+  border: none;
+}
+
+canvas:invalid
+{
+  background-color: #F3FEFF;
+  color: #808A8F;
+  font: 20px sans-serif;
+  margin: 0.3px;
+  overflow: hidden;
+}
+
+a
+{
+  text-decoration: none;
+  color: inherit;
+}
+a:hover
+{
+  color: #FFFFFF;
+  text-decoration: solid underline;
+}
+
+.frame
+{
+  background-color: #373740;
+  color: #F3FEFF;
+  border: 1px outset;
+  border-color: #727272;
+}
+
+.frame > .caption
+{
+  background-color: #727070;
+  color: #030404;
+  padding: 0.1px;
+}
+
+.frame:has(:focus)
+{
+  background-color: #A3A4A4;
+}
+
+.frame > .body
+{
+  background-color: #727270;
+  color: #343430;
+}
+
+ul.lst
+{
+  list-style: none;
+  text-indent: 0px;
+  padding: 0px;
+  margin: 0cm 0.3cm;
+  gap: 0.4px;
+}
+
+h1
+{
+  padding: 0px;
+  margin: 0.4cm 0cm;
+  font-size: 30px;
+}
+
+h2
+{
+  padding: 0px;
+  margin: 0.2cm 0cm;
+  font-size: 27px;
+  text-align: center;
+}
+
+::selection
+{
+  background-color: #9CFF9A;
+  color: #347240;
+}
+
+::picker(select)
+{
+  background-color: #34FF9B;
+  color: #141720;
+}
+
+::file-selector-button
+{
+  background-color: #C3FFA3;
+  color: #14300F;
+  font: 20px sans-serif;
+  padding: 14px;
+  border: 1px solid #505757;
+  border-radius: 8px;
+}
+
+::checkmark
+{
+  color: #737070;
+}
+
+::scroll-button(*)
+{
+  background-color: #148010;
+  color: #80FF52;
+}
+
+details {
+  padding: 0.4px;
+}
+
+details[open]::details-content {
+  padding: 0.2cm;
+}
+
+button
+{
+  background-color: #A3FF9B;
+  color: #147B32;
+  padding: 0.1cm;
+  border-radius: 0.05cm 0.1cm;
+  border: none;
+}
+
+button:hover
+{
+  background-color: #727070;
+  color: #010402;
+}
