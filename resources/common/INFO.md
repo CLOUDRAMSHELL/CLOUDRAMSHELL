@@ -1,0 +1,1 @@
+This directory will hold common data resources that can be used anywhere.
