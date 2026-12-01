@@ -4,7 +4,7 @@ CloudRamShell Version 1.0
 I am Cloud, and this is my primary profile for Github.
 ```
 
-![A matrix cover image](docs/media/cover.jpg)
+![A matrix cover image](media/cover.jpg)
 
 # Other Platforms
 * [X.com](https://x.com/CloudRamShell)
