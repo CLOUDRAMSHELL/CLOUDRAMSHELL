@@ -1,13 +1,20 @@
-```
-CloudRamShell Version 1.0
+You can call me Cloud.
 
-I am Cloud, and this is my primary profile for Github.
-```
+Versed in development, programming, basic cartoon design, and social literature, I can handle simple tasks to my imagination.
 
-![A matrix cover image](media/cover.jpg)
+![Social cover image, digital front page display for matrix background](media/cover.jpg)
 
-# Other Platforms
+# Artwork & Graphic Design
+
+Graphic design is one of my qualities. However, I can publish simple cartoon artwork with cel shading.
+
+![This is me, dancing in the middle of a party.](media/social_cover_image.jpg)
+
+# Social Platforms & Pages
 * [X.com](https://x.com/CloudRamShell)
 * [Github.io](https://cloudramshell.github.io/CLOUDRAMSHELL/)
 * [Stoat](https://stt.gg/2EPe89zH)
 * [Github Profile](https://github.com/CLOUDRAMSHELL)
+
+# Other readme files
+* [SECURITY.md](SECURITY.md)
