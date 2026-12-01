@@ -8,10 +8,6 @@
         {
             map.set(this, {});
         }
-        [Symbol.discard]()
-        {
-            map.delete(this);
-        }
         get valid()
         {
             return map.has(this);
