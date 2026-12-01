@@ -101,7 +101,7 @@ a:hover
   padding: 0.1cm;
 }
 
-.topbar nav section
+.topbar nav article
 {
   padding: 1.3cm;
   background: #303030;
@@ -110,7 +110,7 @@ a:hover
   border: 2px outset #627778;
   border-radius: 0.2cm 0.3cm;
 }
-.tobpar nav section a
+.tobpar nav article a
 {
   color: inherot;
   text-decoration: none;
