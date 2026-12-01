@@ -8,7 +8,7 @@ Versed in development, programming, basic cartoon design, and social literature,
 
 Graphic design is one of my qualities. However, I can publish simple cartoon artwork with cel shading.
 
-![This is me, dancing in the middle of a party.](media/social_cover_image.jpg)
+![This is me, dancing in the middle of a party.](media/social_cover_image.png)
 
 # Social Platforms & Pages
 * [X.com](https://x.com/CloudRamShell)
