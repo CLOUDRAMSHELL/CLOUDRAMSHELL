@@ -127,4 +127,60 @@
             return false;
         return map.has(obj);
     };
+
+    class HTMLSocialLink extends MappedHTMLElement
+    {
+        static observedAttributes = ["title","href"];
+        constructor()
+        {
+            super();
+            var ent = map.get(this);
+            var shadow = this.attachShadow({mode: open});
+            var a = document.createElement("a");
+            ent.a = a;
+            shadow.appendChild(a);
+            var body_slot = document.createElement("slot");
+            var div = document.createElement("div");
+            div.style = `
+                position: absolute;
+                left: 0%;
+                top: 0%;
+                width: 100%;
+                height: 100%;
+                padding: 0.3cm;
+                overflow: auto;
+                background: #F3FEFF;
+                color: #343435;
+            `;
+            a.appendChild(div);
+            var caption = document.createElement("h1");
+            caption.style = `
+                font: 140% sans-serif;
+                color: #828A8B;
+            `;
+            div.appendChild(caption);
+            div.appendChild(slot);
+            ent.caption = caption;
+            ent.slot = slot;
+
+            this.update();
+        }
+        update()
+        {
+            if (!map.has(this)) return;
+            var ent = map.get(this);
+            var caption = ent.caption;
+            caption.innerText = this.getAttribute("title");
+            var a = ent.a;
+            a.href = this.getAttribute("href");
+        }
+
+        // Callback to be used when updating
+        attributeChangedCallback()
+        {
+            this.update();
+        }
+    };
+
+    customElements.define("social", HTMLSocialLink);
 })();
