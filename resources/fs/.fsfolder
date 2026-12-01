@@ -1,0 +1,17 @@
+{
+    "entries": [
+        {
+            "name": "applications",
+            "type": "directory"
+        }
+    ],
+    "permissions": {
+        "cloudramshell": {
+            "write": true
+        }
+    },
+    "information": {
+        "displayName": "Storage",
+        "showInExplorer": false
+    }
+}
