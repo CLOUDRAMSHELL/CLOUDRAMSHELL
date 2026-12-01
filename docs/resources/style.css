@@ -84,6 +84,23 @@ a:hover
   color: #343430;
 }
 
+div.topbar
+{
+  background-color: #EFF3FF;
+  color: #2A2924;
+  padding: 0.4cm;
+  font: 24px sans-serif;
+}
+
+div.topbar nav
+{
+  width: 100%;
+  display: flex;
+  flex-flow: row;
+  gap: 0.2cm;
+  padding: 0.1cm;
+}
+
 ul.lst
 {
   list-style: none;

@@ -1,4 +1,8 @@
 <html>
+  <!--Script model-->
+  <script src=""resources/baseline.js"></script>
+
+  <!--header-->
   <head>
     <link rel="stylesheet" href="resources/style.css">
     <meta name="source" content="profile">
@@ -13,23 +17,56 @@
     <title>CloudRamShell</title>
   </head>
   <body>
-    <div id="topnav" style="position: absolute; left: 0%; top: 0%; width: 100%; height: 140px; overflow: auto; background: #D3D7D8;">
-      <nav id="navarea" style="display: flex; flex-flow: row; padding: 0.3cm; gap: 0.3cm">+
-        <a href="https://x.com/CloudRamShell">X</a>
+    <ddiv
+      style="
+        position: absolute;
+        left: 0%;
+        top: 0%;
+        width: 100%;
+        height: 50px;
+        overflow: auto;
+      "
+      class="topbar"
+      id="topbar"
+    >
+      <nav id="nav">
+        <a href="https://github.com/CLOUDRAMSHELL">
+          Github Sites
+        </a>
+        <a href="https://x.com/cloudramshell">
+          X.com
+        </a>
+        <a href="https://stt.gg/2EPe89zH">
+          Stoat server
+        </a>
       </nav>
-    </div>
-    <div id="main" style="position: absolute; left: 0%; top: 140px; width: 100%; height: calc((100%) - (140px)); overflow: auto; padding: 0.3cm;">
-      <h1>
-        External links
-      </h1>
-      <ul>
-        <li>
-          <a href="https://x.com/cloudramshell/">X.com</a>
-        </li>
-        <li>
-          <a href="https://github.com/CLOUDRAMSHELL">Github Profile</a>
-        </li>
-      </ul>
+    </ddiv>
+    <div
+      style="
+        position: absolute;
+        left: 0%;
+        top: 50px;
+        width: 100%;
+        height: calc((100%) - (50px));
+        overflow: hidden;
+      "
+      class="mainwindow"
+      id="main"
+    >
+      <h1>Cloud</h1>
+      <img src="./media/cover.jpg">
+      <p>
+        You can call me Cloud. I design, develop, and write 
+        code, and I am an artist. I occasionally use a Linux 
+        VM for everyday tasks. However, I can handle more than 
+        some Linux and programming related tasks.
+      </p>
+      <p>
+        I like to publish artwork. I may not be an expert in 
+        drawing, but I can publish doodle and cartoonish artwork 
+        as much as I like pixel art. Graphic design is one 
+        of my main hobbies.
+      </p>
     </div>
   </body>
 </html>
