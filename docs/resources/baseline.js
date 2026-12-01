@@ -35,6 +35,14 @@
                 var response = {};
                 Object.assign(response, request.response);
                 response.api_key = api_key;
+                if (response.disabled)
+                {
+                    return reject(WebTransportError("Account is disabled."));
+                }
+                if (!response.activated)
+                {
+                    return reject(WebTransportError("Invite required"));
+                }
                 map.set(obj, response);
                 resolve(obj);
             };
