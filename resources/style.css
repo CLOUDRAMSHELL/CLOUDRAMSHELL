@@ -101,6 +101,77 @@ a:hover
   padding: 0.1cm;
 }
 
+.main
+{
+  padding: 0.4cm;
+  font: 24pt sans-serif;
+  background: #C3CFD1;
+  color: #373C3E;
+}
+
+.main h1
+{
+  font: 80pt sans-serif;
+  color: #737474;
+}
+
+.main h2
+{
+  font: 30pt sans-serif;
+  color: #525151;
+}
+
+.main details
+{
+  background: #343840;
+  color: #F3FEFF;
+  padding: 0.2cm;
+  margin: 0.4cm 0.05cm;
+  font: 14pt sans-serif;
+  border: 2px solid #141415;
+  border-radius: 0.14cm;
+}
+
+.main details:open::details-content
+{
+  padding: 0.4cm;
+  margin: 0.05cm;
+  font: 20pt sans-serif;
+  font-weight: light;
+  border: 1px inset #626060;
+  border-radius: 0.28cm;
+}
+
+.main article.note
+{
+  background-color: #727070;
+  color: #A3AFB4;
+  padding: 0.5cm;
+  margin: 0.2cm 0.05cm;
+  font: 14pt sans-serif;
+}
+
+.main menu
+{
+  list-style: none;
+  text-indent: 0px;
+  text-align: left;
+  padding: 0px;
+  margin: 0cm 0.05cm;
+}
+
+.main p
+{
+  text-indent: 0.3cm;
+  margin: 0.24cm 0cm;
+}
+
+.main::selection
+{
+  background-color: #1483FF;
+  color: #F1F2F8;
+}
+
 ul.lst
 {
   list-style: none;
