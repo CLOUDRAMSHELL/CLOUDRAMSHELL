@@ -60,7 +60,7 @@
         {
             super();
             var ent = map.get(this);
-            var shadow = this.attachShadow({mode: open});
+            var shadow = this.attachShadow({mode: "open"});
             var a = document.createElement("a");
             ent.a = a;
             shadow.appendChild(a);
