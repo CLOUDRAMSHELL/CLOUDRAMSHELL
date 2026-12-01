@@ -1,0 +1,44 @@
+<!doctype xml>
+
+<!--
+    XML DESCRIPTION OF BLACKLISTED USERS
+
+    For applications and games that need to blacklist
+    specific users for safety reasons, this is a
+    predefined blacklist document for users who are
+    to be excluded for various reasons, including
+    safety risks. You can combine this with your
+    own blacklist.
+
+    The blacklist takes the following format for
+    each entry:
+    <user
+        id="user_72394815"
+    >
+        Inside the user tag, a full description
+        describing the reason that the userr is
+        blacklisted. It fully documents the account
+        of all evidence that was found. The user
+        tag may also contain child tags describing
+        various resources provided as evidence.
+        Text contents may contain markdown.
+    </user>
+
+    Each blacklist comes in a container.
+-->
+
+<platform name="twitter">
+    <user id+"realRubenSim">
+        User was listed because his account was 
+        associated with child safety risks that 
+        were detected during X investigations.
+    </user>
+    <user id="realSchlep">
+        User was listed because his account was 
+        associated with child safety risks that 
+        were detected during X investigations.
+    </user>
+</platform>
+<platform name="github">
+
+</platform>
