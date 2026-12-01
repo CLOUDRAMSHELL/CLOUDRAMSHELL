@@ -101,6 +101,21 @@ a:hover
   padding: 0.1cm;
 }
 
+.topbar nav section
+{
+  padding: 0.3cm;
+  background: #303030;
+  color: #B3B6B8;
+  font: 14pt sans-serif;
+  border: 2px outset #627778;
+  border-radius: 0.2cm 0.3cm;
+}
+.tobpar nav section a
+{
+  color: inherot;
+  text-decoration: none;
+}
+
 .main
 {
   padding: 0.4cm;
