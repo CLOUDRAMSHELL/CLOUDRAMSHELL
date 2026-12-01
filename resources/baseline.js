@@ -59,7 +59,7 @@
         });
         return await promise;
     }
-    Object.assign(VMObject.prototype, {
+    VMObject.prototype = {
         [Symbol.dispose]()
         {
             this.close();
@@ -91,7 +91,7 @@
             var v = map.get(this) || {};
             return (v.api_key) || "";
         }
-    });
+    };
 
     // A HTML element base class.
     class MappedHTMLElement extends HTMLElemennt
