@@ -18,6 +18,73 @@
         }
     };
 
+    // Prototype object returns. The `new` constructor is not 
+    // required, because it is basicallyy an async function 
+    // rather than an abstract class.
+    async function VMObject(api_key){
+        var promise = new Promise(async (resolve, reject)=>{
+            var request = new XMLHttpRequest();
+            request.setRequestHeader("Authentication", "Bearer "+api_key);
+            request.onerror = (ev)=>{
+                reject(WebTransportError("Unable to fetch"));
+            };
+            request.onload = ()=>{
+                // Create and return a valid VMObject derivative
+                var obj = {};
+                obj.__proto__ = VMObject.prototype;
+                var response = {};
+                Object.assign(response, request.response);
+                response.api_key = api_key;
+                map.set(obj, response);
+                resolve(obj);
+            };
+            request.responseType = XMLHttpRequest.responseType.Object
+            request.onabort = ()=>{
+                resolve(null);
+            };
+            request.ontimeout = ()=>{
+                resolve(null);
+            };
+            
+            await request.open("GET", "https://api.instabox.sh/v1/me", true);
+            await request.send();
+        });
+        return await promise;
+    }
+    Object.assign(VMObject.prototype, {
+        [Symbol.dispose]()
+        {
+            this.close();
+        },
+        [Symbol.toString]()
+        {
+            if (!map.has(this)) return "";
+            var g = map.get(this);
+            return g.api_key;
+        },
+        get valid()
+        {
+            return map.has(this);
+        },
+        close()
+        {
+            if (!this.valid) return;
+            map.delete(this);
+        },
+        get name()
+        {
+            if (!this.valid) return "";
+            var v = map.get(this) || {};
+            return (v.name) || "";
+        },
+        get api_key()
+        {
+            if (!this.valid) return "";
+            var v = map.get(this) || {};
+            return (v.api_key) || "";
+        }
+    });
+
     // A HTML element base class.
     class MappedHTMLElement extends HTMLElemennt
     {
