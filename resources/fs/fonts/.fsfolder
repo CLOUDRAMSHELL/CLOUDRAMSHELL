@@ -1,0 +1,14 @@
+{
+    "entries": [
+        {
+    ],
+    "permissions": {
+        "cloudramshell": {
+            "write": true
+        }
+    },
+    "information": {
+        "displayName": "Fonts",
+        "showInExplorer": false
+    }
+}
