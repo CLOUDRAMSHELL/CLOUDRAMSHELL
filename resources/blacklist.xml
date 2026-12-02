@@ -28,6 +28,13 @@
 -->
 
 <platform name="twitter">
+    <!--
+        Here, users blacklisted from present and
+        future X follower interactions are listed
+        here. Those listed are blocked, and will
+        not receive any notifications whenever I
+        post on X.
+    -->
     <user id+"realRubenSim">
         User was listed because his account was 
         associated with child safety risks that 
@@ -40,5 +47,13 @@
     </user>
 </platform>
 <platform name="github">
-
+    <!--
+        Here, users blacklisted from present andd
+        future Github projects are displayed here.
+        Those listed here are not added as
+        contributors, including those deemed safety
+        and security risks. This generally could list
+        owners of repositories that are used
+        nefariously.
+    -->
 </platform>
